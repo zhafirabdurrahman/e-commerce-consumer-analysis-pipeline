@@ -24,7 +24,8 @@ The objectives of this project are:
 ---
 
 ## 📊 Dataset Overview
-The dataset used in this project is stored in CSV format and consists of **1,000 customer transaction records** with **28 attributes**. It captures a comprehensive view of customer demographics, purchasing behavior, transaction details, and customer experience metrics, enabling in-depth exploratory data analysis.
+The dataset used in this project is sourced from [Mendeley Data](https://data.mendeley.com/datasets/5p26b3dmd9/1) and stored in CSV format. It consists of **1,000 customer transaction records** with **28 attributes**, capturing customer demographics, purchasing behavior, transaction details, and customer experience metrics.
+
 
 ### 🔑 Key Data Components
 The dataset includes the following groups of variables:
