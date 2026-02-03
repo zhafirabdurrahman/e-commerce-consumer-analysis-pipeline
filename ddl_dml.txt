@@ -1,0 +1,75 @@
+Nama    : Muhammad Zhafir Abdurrahman
+Batch   : RMT-049
+
+Text berisikan SQL Query untuk DDL dan dalam
+
+
+1. DDL 
+
+DROP TABLE IF EXISTS table_m3;
+
+CREATE TABLE table_m3 (
+    customer_id VARCHAR(50),
+    age INTEGER,
+    gender VARCHAR(50),
+    income_level VARCHAR(50),
+    marital_status VARCHAR(50),
+    education_level VARCHAR(50),
+    occupation VARCHAR(50),
+    location VARCHAR(50),
+    purchase_category VARCHAR(50),
+    purchase_amount VARCHAR(50),
+    frequency_of_purchase INTEGER,
+    purchase_channel VARCHAR(50),
+    brand_loyalty INTEGER,
+    product_rating INTEGER,
+    time_spent_on_product_research_hours FLOAT,
+    social_media_influence VARCHAR(50),
+    discount_sensitivity VARCHAR(50),
+    return_rate INTEGER,
+    customer_satisfaction INTEGER,
+    engagement_with_ads VARCHAR(50),
+    device_used_for_shopping VARCHAR(50),
+    payment_method VARCHAR(50),
+    time_of_purchase VARCHAR(50),
+    discount_used BOOLEAN,
+    customer_loyalty_program_member BOOLEAN,
+    purchase_intent VARCHAR(50),
+    shipping_preference VARCHAR(50),
+    time_to_decision INTEGER
+);
+
+2. DML
+COPY table_m3 (
+	customer_id,
+    age,
+    gender,
+    income_level,
+    marital_status,
+    education_level,
+    occupation,
+    location,
+    purchase_category,
+    purchase_amount,
+    frequency_of_purchase,
+    purchase_channel,
+    brand_loyalty,
+    product_rating,
+    time_spent_on_product_research_hours,
+    social_media_influence,
+    discount_sensitivity,
+    return_rate,
+    customer_satisfaction,
+    engagement_with_ads,
+    device_used_for_shopping,
+    payment_method,
+    time_of_purchase,
+    discount_used,
+    customer_loyalty_program_member,
+    purchase_intent,
+    shipping_preference,
+    time_to_decision
+)
+FROM '/tmp/data.csv'
+DELIMITER ','
+CSV HEADER;
